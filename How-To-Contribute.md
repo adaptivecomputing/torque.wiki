@@ -12,6 +12,8 @@ Fill out the form for the [user's list](http://www.supercluster.org/mailman/list
 
 If you are unfamiliar with git, feel free to explore [this](http://learn.github.com/p/intro.html), [this](http://openhatch.org/missions/git) or other demos.
 
+**Second NOTE**: Please create pull requests against development branches. For example, a pull request for 5.0 should be made against 5.0-dev instead of 5.0.1 or 5.0.2. When in doubt the branch named development is the safest.
+
 ### Requirements for All Check-ins:
 Any contribution provided to TORQUE must not break any current unit tests, and must compile without any warnings from gcc. Additional unit tests are not required for all patches, but adding unit tests that show the need / prove the viability of your patch will help ensure that it is adopted and that that adoption happens quickly. TORQUE uses the check unit test framework. A tutorial for this framework can be found [here](http://check.sourceforge.net/doc/check_html/check_3.html).
 
