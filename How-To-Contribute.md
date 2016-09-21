@@ -8,11 +8,11 @@ Fill out the form for the [user's list](http://www.supercluster.org/mailman/list
 1. Clone the current repository and create your local branch.
 2. Proceed to develop and test the contribution. 
 3. Once completed, submit a pull request with your repository's information and we will follow up with you.
-**NOTE**: Past experience has taught us that contributions work best if users become familiar with the code by working on bugs before attempting to author new features.
+**NOTE**: Past experience has taught us that contributions work best if users become familiar with the code by working on bugs before attempting to author significant new features.
 
 If you are unfamiliar with git, feel free to explore [this](http://learn.github.com/p/intro.html), [this](http://openhatch.org/missions/git) or other demos.
 
-**Second NOTE**: Please create pull requests against development branches. For example, a pull request for 5.0 should be made against 5.0-dev instead of 5.0.1 or 5.0.2. When in doubt the branch named development is the safest.
+**Second NOTE**: Please create pull requests against development branches (develop, or X.Y-dev). For example, a pull request for 5.0 should be made against 5.0-dev instead of 5.0.1 or 5.0.2. When in doubt the branch named development is the safest. Generally speaking, a pull request for a bug fix should be made for the development branch governing the code where it was detected: a pull request for a bug found in 6.0.1 should be made against 6.0-dev. When in doubt, a pull request can always go against develop and then we can discuss any other branches it should be cherry-picked into. No pull requests will be merged into master.
 
 ### Requirements for All Check-ins:
 Any contribution provided to TORQUE must not break any current unit tests, and must compile without any warnings from gcc. Additional unit tests are not required for all patches, but adding unit tests that show the need / prove the viability of your patch will help ensure that it is adopted and that that adoption happens quickly. TORQUE uses the check unit test framework. A tutorial for this framework can be found [here](http://check.sourceforge.net/doc/check_html/check_3.html).
