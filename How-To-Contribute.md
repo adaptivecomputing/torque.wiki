@@ -8,6 +8,7 @@ Fill out the form for the [user's list](http://www.supercluster.org/mailman/list
 1. Clone the current repository and create your local branch.
 2. Proceed to develop and test the contribution. 
 3. Once completed, submit a pull request with your repository's information and we will follow up with you.
+
 **NOTE**: Past experience has taught us that contributions work best if users become familiar with the code by working on bugs before attempting to author significant new features.
 
 If you are unfamiliar with git, feel free to explore [this](http://learn.github.com/p/intro.html), [this](http://openhatch.org/missions/git) or other demos.
